@@ -8,7 +8,7 @@
 
 I use coding agents every day, and they are still a black box to me. This study follows a two-stage plan:
 
-1. **Use and take apart:** examine how open-source and commercial coding agents handle planning, tool loops, permission boundaries, context compression and network isolation, keeping small reproduction tasks in [T1](https://github.com/Zeeekrom/ai-mini-lab) and capability notes here.
+1. **Use and take apart:** examine how open-source and commercial coding and agent runtimes (including Claude Code, Codex, OpenCode, Pi and Hermes Agent) handle planning, tool loops, memory injection, permission boundaries, context compression and network isolation, keeping small reproduction tasks in [T1](https://github.com/Zeeekrom/ai-mini-lab) and capability notes here.
 2. **Rebuild and compare:** on an open-source base, rebuild the core mechanisms one at a time — tool loop, context management, plan mode, execution approvals, sub-agents and editor integration — then benchmark on identical coding tasks against existing tools, measuring task completion, manual interventions and boundary enforcement.
 
 **Purpose:** having built one, know how this kind of AI-native application is designed, when to trust it and how to control it.

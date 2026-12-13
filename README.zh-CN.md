@@ -25,7 +25,7 @@
 
 ## 状态
 
-已在私有仓库完成第一步四维拆解与第二步首个模块重建及确定性 A/B 验证。本展示仓库不公开源码。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
+已在私有仓库完成第一步四维拆解与第二步首个模块重建及确定性 A/B 验证；下一步是和现有工具做**真实大模型横向实测**。本展示仓库不公开源码。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
 
 拆解笔记和测试细节可约看；你要是碰到过同样的问题，也很想听听你当时卡在哪：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 

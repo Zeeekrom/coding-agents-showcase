@@ -25,7 +25,7 @@ Built **Module 01 (Pre-execution Approval Gate + Plan & Loop Guard)** on Pi's of
 
 ## Status
 
-Stage 1 four-mechanism teardown and Stage 2 Module 01 (with deterministic Pi SDK A/B verification) are complete in the private workspace; **live benchmark runs** against existing tools are next. No source code is published in this showcase repository. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
+Stage 1 four-mechanism teardown and Stage 2 Module 01 (with deterministic Pi SDK A/B verification) are complete in the private workspace. No source code is published in this showcase repository. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 Teardown notes and test details are available on request, and if you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 

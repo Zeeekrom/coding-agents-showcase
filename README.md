@@ -4,6 +4,8 @@
 
 **A small coding agent on an open-source base, rebuilt feature by feature**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t2/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 I use coding agents every day, and they are still a black box to me. This study follows a two-stage plan:

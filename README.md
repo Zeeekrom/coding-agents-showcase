@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**A small coding agent on an open-source base, rebuilt feature by feature**
+**A small coding agent on an open-source base, rebuilt feature by feature**. **Research**: one module rebuilt and tested against a script, no live-model runs yet.
+
+| | |
+|---|---|
+| **Problem** | I use AI coding agents every day and they are still a black box to me: I cannot say how they decide the next step, when they should stop and ask, or what it is safe to hand them. |
+| **What I built** | First I took apart five agents (Pi, OpenCode, Hermes Agent, Codex, Claude Code) across four mechanisms. Then, on the open-source agent Pi, I rebuilt a first module: an approval step before risky actions, plus a plan mode and a loop guard. It uses Pi's own SDK and extension hooks, with no fork and the MIT notice kept, and a 3-task test harness. |
+| **Key choice** | Extend Pi through its own SDK and hooks rather than fork it or write an agent from scratch: Pi is small enough to rebuild one mechanism at a time, and upstream updates need no merging. A zero-cost scripted comparison comes before any real model. |
+| **Results** | The type check passes and 5 of 5 integration tests pass. In a 3-task A/B run, plain Pi and guarded Pi both passed 3 of 3. On the task with unsafe calls, guarded Pi blocked 2 and left the protected `.env` intact, while plain Pi overwrote it. Spend so far: $0. |
+| **My part, AI's part** | AI coding agents (Antigravity, Claude Code) wrote the code, the teardown notes and the test harness. I set the two-step plan and the rules, chose to check the module against plain Pi on the same tasks, and accept or reject every change. |
+| **What went wrong, and limits** | The A/B is driven by a fixed script, not a real model, so it shows the module blocks what it should and normal work still finishes, but not how a real model reacts to being blocked. Limits: 0 comparison runs with a real model so far. |
+| **Tools** | Pi · TypeScript · Node test runner · Antigravity · Claude Code |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.

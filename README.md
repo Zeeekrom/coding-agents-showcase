@@ -14,6 +14,10 @@
 | **What went wrong, and limits** | The A/B is driven by a fixed script, not a real model, so it shows the module blocks what it should and normal work still finishes, but not how a real model reacts to being blocked. Limits: 0 comparison runs with a real model so far. |
 | **Tools** | Pi · TypeScript · Node test runner · Antigravity · Claude Code |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >

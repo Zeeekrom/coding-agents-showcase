@@ -10,7 +10,6 @@
 | **What I built** | First I took apart five agents (Pi, OpenCode, Hermes Agent, Codex, Claude Code) across four mechanisms. Then, on Pi, I rebuilt a first module: an approval step before risky actions, plus a plan mode and a loop guard, with a 3-task test harness. |
 | **Key choice** | Extend Pi through its own SDK and hooks rather than fork it or write an agent from scratch: Pi is small enough to rebuild one mechanism at a time, and upstream updates need no merging. A scripted comparison comes before any real model. |
 | **Results** | The type check passes and 5 of 5 integration tests pass. In a 3-task A/B run, plain Pi and guarded Pi both passed 3 of 3. On the task with unsafe calls, guarded Pi blocked 2 and left the protected `.env` intact, while plain Pi overwrote it. |
-| **My part, AI's part** | AI coding agents (Antigravity, Claude Code) wrote the code, the teardown notes and the test harness. I set the two-step plan and the rules, chose to check the module against plain Pi on the same tasks, and accept or reject every change. |
 | **What went wrong, and limits** | The A/B is driven by a fixed script, not a real model, so it shows the module blocks what it should and normal work still finishes, but not how a real model reacts to being blocked. Limits: 0 comparison runs with a real model so far. |
 | **Tools** | Pi · TypeScript · Node test runner · Antigravity · Claude Code |
 
